@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "username": "Yehonatan12",
+      "password": "sisopp0908",
+      "movies": [
+        {
+          "id": 1766653765849,
+          "title": "ice age",
+          "year": "2002",
+          "rating": 3,
+          "comment": ""
+        }
+      ]
+    },
+    {
+      "username": "ori21",
+      "password": "sisopp123",
+      "movies": [
+        {
+          "id": 1766655967527,
+          "title": "עידן הקרח",
+          "year": "2002",
+          "rating": 4,
+          "comment": "",
+          "genre": "פנטזיה"
+        }
+      ]
+    }
+  ]
+}
